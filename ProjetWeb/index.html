@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PfeHub — Final Year Projects Repository</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <section class="hero">
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+      <div class="hero-blob blob3"></div>
+      <nav>
+        <div class="logo-wrapper">
+          <div class="logo-circle" onclick="showLogo()">
+            <img src="isitcomlogo.png" alt="Logo ISITCOM" id="mini-logo">
+          </div>
+          <div class="logo">Pfe<span>Hub</span></div>
+        </div>
+        <a class="nav-cta" href="auth.html">Sign In</a>
+      </nav>
+      
+      <div id="logoModal" class="modal" onclick="closeModal()">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="imgFull">
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge">
+          <div class="hero-badge-dot"></div>
+          Tunisia's #1 PFE Repository
+        </div>
+        <h1>Discover &amp; Share<br /><em>Final Year Projects</em></h1>
+        <p class="hero-sub">
+          Access hundreds of end-of-study reports, filter by category, year, or
+          topic — all in one beautifully organized platform.
+        </p>
+        <div class="hero-btns">
+          <a class="btn-primary" href="auth.html">Get Started — It's Free</a>
+          <a class="btn-secondary" href="auth.html">Sign In</a>
+        </div>
+      </div>
+
+      <div class="stats-band">
+        <div class="stat-item">
+          <div class="stat-num"><span class="counter" data-target="500">0</span>+</div>
+          <div class="stat-lbl">Projects</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="counter" data-target="12">0</span></div>
+          <div class="stat-lbl">Categories</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="counter" data-target="3000">0</span>K+</div>
+          <div class="stat-lbl">Students</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">Free</div>
+          <div class="stat-lbl">Always</div>
+        </div>
+      </div>
+
+      <svg
+        class="wave"
+        viewBox="0 0 1440 60"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path d="M0 60 C360 0 1080 0 1440 60 L1440 60 L0 60 Z" fill="#ffffff" />
+      </svg>
+    </section>
+
+    <section class="features">
+      <div class="features-inner">
+        <div class="section-tag">Why PfeHub?</div>
+        <h2 class="section-h2">Everything you need, in one place</h2>
+        <p class="section-sub">
+          Built for engineering students who want to learn from and share great
+          academic work.
+        </p>
+        <div class="feat-grid">
+          <div class="feat-card">
+            <div class="feat-icon">
+              <svg
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414A1 1 0 0119 9.414V19a2 2 0 01-2 2z"
+                />
+              </svg>
+
+            </div>
+            
+            <div class="feat-title">Organized PDF Library</div>
+            <div class="feat-desc">
+              Every project stored as a readable PDF — preview instantly in your
+              browser or download in one click.
+            </div>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">
+              <svg
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21l-4.35-4.35" />
+              </svg>
+            </div>
+            <div class="feat-title">Smart Search &amp; Filters</div>
+            <div class="feat-desc">
+              Search by title, author, year, or category. Find the exact project
+              you need in seconds.
+            </div>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">
+              <svg
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"
+                />
+              </svg>
+            </div>
+            <div class="feat-title">Multiple Disciplines</div>
+            <div class="feat-desc">
+              AI, Cybersecurity, IoT, Networks, Data Engineering, Software
+              Engineering and more.
+            </div>
+          </div>
+          <div class="feat-card">
+            <div class="feat-icon">
+              <svg
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+              </svg>
+            </div>
+            <div class="feat-title">Student Community</div>
+            <div class="feat-desc">
+              Join thousands of students from Tunisian universities sharing
+              knowledge and inspiration.
+            </div>
+          </div>
+        </div>
+      </div>
+   
+  
+
+    <section class="cta-section">
+      <h2>Ready to explore?</h2>
+      <p>
+        Create your free account and start browsing hundreds of PFE projects
+        today.
+      </p>
+      <a class="btn-primary" href="auth.html">Create Free Account</a>
+    </section>
+
+    <footer>
+      &copy; 2026<strong>PfeHub</strong> — Built for Tunisian Engineering
+      Students
+    </footer>
+
+
+
+
+
+
+    
+    <script>
+      function showLogo() {
+        const modal = document.getElementById("logoModal");
+        const modalImg = document.getElementById("imgFull");
+        const miniLogo = document.getElementById("mini-logo");
+        
+        modal.style.display = "flex";
+        modalImg.src = miniLogo.src; 
+      }
+      
+      function closeModal() {
+        document.getElementById("logoModal").style.display = "none";
+      }
+      </script>
+      <script>
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200; // Plus le chiffre est petit, plus l'animation est rapide
+        
+        const startCounters = (entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const target = entry.target;
+              const updateCount = () => {
+                const finalValue = +target.getAttribute('data-target');
+                const count = +target.innerText;
+                
+                
+                const inc = finalValue / speed;
+        
+                if (count < finalValue) {
+                  target.innerText = Math.ceil(count + inc);
+                  setTimeout(updateCount, 1);
+                } else {
+                  target.innerText = finalValue;
+                }
+              };
+              updateCount();
+              
+              observer.unobserve(target);
+            }
+          });
+        };
+        
+        const observer = new IntersectionObserver(startCounters, {
+          threshold: 0.5 
+        });
+        
+        counters.forEach(counter => observer.observe(counter));
+        </script>
+  </body>
+</html>
